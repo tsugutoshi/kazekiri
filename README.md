@@ -6,6 +6,7 @@
 - `terms.html` — 利用規約
 - `support.html`、`index.html` — 遊び方とサポート
 - `deletion.html` — 登録の削除
+- `privacy-en.html`、`terms-en.html`、`support-en.html`、`deletion-en.html` — 上の4ページの英語版
 
 GitHub Pagesの公開対象は `main` ブランチのルートです。
 
