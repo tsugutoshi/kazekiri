@@ -3,12 +3,12 @@
 <header>ONIBIGAESHI</header><main><h1>Privacy Policy</h1>
 <p>This page explains what information the game "鬼火返し　四神絵巻" (ONIBIGAESHI, "the App") handles, why, how long it is kept, and how to delete it.</p>
 <p>This is an English translation of the Japanese original. If the two differ, the Japanese version applies, unless the law of the place where you live says otherwise.</p>
-<p>It covers version 1.8.0 RC15, which is distributed for internal and closed testing. Up to RC9, the game was called "風斬　四神絵巻" (KAZEKIRI).</p>
-<p>Effective date: December 26, 2026</p>
+<p>It covers version 1.9.0 RC2, which is distributed for internal and closed testing. Up to RC9, the game was called "風斬　四神絵巻" (KAZEKIRI).</p>
+<p>Effective date: December 26, 2026<br>Last updated: December 27, 2026 (applies from version 1.9.0 RC2; version 1.8.0 RC15 has no in-app purchases)</p>
 <h2>1. Information stored on your device</h2>
 <p>The following is stored on the device you play on. The App has no feature that sends a copy of these results or settings to a server of the operator.</p>
-<ul><li>Results, such as cleared courses, best scores, seals and magatama</li><li>Settings such as sound, controls and graphics, and the outfit you chose</li><li>The state of a fight you left partway (used for "Continue")</li><li>The input log of your best score</li><li>Whether you can use the online ranks, and the age limit used for that decision. If you cannot, the App keeps that result and the year and month in which you answered, and asks again one year later (your birth year and month are not stored)</li><li>An identification key for the online ranks (a random string made on your device when you first open the ranks, only if you can use them)</li><li>Names you have hidden, your registered nickname, your auto-join setting and your consent to the terms</li></ul>
-<p>A file exported from the Journal contains only your results. It does not contain the identification key or settings. The file is saved where you choose.</p>
+<ul><li>Results, such as cleared courses, best scores, seals and magatama</li><li>Settings such as sound, controls and graphics, and the outfit you chose</li><li>The state of a fight you left partway (used for "Continue")</li><li>The input log of your best score</li><li>Whether you can use the online ranks, and the age limit used for that decision. If you cannot, the App keeps that result and the year and month in which you answered, and asks again one year later (your birth year and month are not stored)</li><li>An identification key for the online ranks (a random string made on your device when you first open the ranks, only if you can use them)</li><li>Names you have hidden, your registered nickname, your auto-join setting and your consent to the terms, the time a purchase was last checked, and a value that tells purchases apart (the purchase token converted into a form that is hard to reverse)</li></ul>
+<p>A file exported from the Journal contains only your results. It does not contain the identification key, settings or purchase information. The file is saved where you choose.</p>
 <h2>2. Information sent for the online ranks</h2>
 <p>When you first open the ranks, the App asks for your birth year and month. This is used on your device to decide whether you are 16 or older. The year and month are neither sent nor stored. The App does not connect to the ranking server until you answer, or if you are under 16.</p>
 <p>If you are 16 or older and use the online ranks, the following is sent to the ranking server. Nothing is sent if you do not open the ranks and have not joined.</p>
@@ -20,36 +20,41 @@
 <tr><td>Score, input log and course generation data (while you have joined)</td><td>To check that the score is correct and to rank it. The input log is used for checking and is not stored in the ranking database</td></tr>
 <tr><td>The reported name and a value that identifies the reporter (if you report)</td><td>To review and act on improper names</td></tr></table>
 <p>Your registered nickname, best scores and ranks are visible to other users. Do not register a name that identifies you, such as your real name, school or contact details. Auto-join is optional and can be stopped at any time.</p>
-<h2>3. Taking part in the test</h2>
+<h2>3. In-app purchases</h2>
+<p>Payments are processed by Google Play. The operator does not receive card numbers or bank account details.</p>
+<p>In the Google Play version, a purchase token is sent to a verification server and checked with Google Play. This happens when you buy or restore, and about once a day when you open the App. The server does not store the purchase token or the result.</p>
+<h2>4. Taking part in the test</h2>
 <p>To decide who receives the test, the email address of each participant's Google Account, or the address of a Google Group they belong to, is registered in Google Play Console. When you accept the invitation, Google shares your email address and information about your use of the App with the operator. It is used to manage distribution and to look into problems.</p>
-<h2>4. Information you give when you contact us</h2>
+<h2>5. Information you give when you contact us</h2>
 <p>When you contact us, we may receive your email address, name, message, device model and similar details. We use them to reply, look into problems and contact you when needed. Do not send passwords, card details or your identification key.</p>
-<h2>5. Information we do not handle</h2>
+<h2>6. Information we do not handle</h2>
 <p>The App shows no ads, does not track you for advertising, and includes no external analytics service. It does not ask for permission to read your location, contacts, camera, microphone or the photos on your device.</p>
 <p>Google and Apple, which distribute the App, may handle installation and error information on their own, depending on your store and device settings. Their own policies apply.</p>
-<h2>6. External services and sharing</h2>
+<h2>7. External services and sharing</h2>
 <p>We use Supabase (Supabase Pte. Ltd.) to run the online ranks. The ranking database is located in Tokyo. The company is based outside Japan, and information needed to run the service may be handled outside Japan. IP addresses and connection times may remain in communication logs.</p>
+<p>The purchase verification server runs on Google Cloud in Tokyo. IP addresses, connection times and the type of device or app remain in its communication logs. The purchase token is not included in these logs. Information needed to run the service may be handled outside Japan.</p>
 <ul><li><a href="https://supabase.com/privacy">Supabase Privacy Policy</a></li><li><a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a></li></ul>
 <p>The operator does not sell users' information. Except as described above or as required by law, we do not provide personal information to third parties without your consent.</p>
-<h2>7. How we protect information</h2>
-<ul><li>Communication with the ranking server is encrypted with HTTPS.</li><li>On the server, the identification key is converted into a value that is hard to reverse.</li><li>The ranking database is restricted so that it cannot be read or written directly from the App or from outside.</li></ul>
-<h2>8. Retention and deletion</h2>
+<h2>8. How we protect information</h2>
+<ul><li>Communication with the ranking server and the purchase verification server is encrypted with HTTPS.</li><li>On the server, the identification key is converted into a value that is hard to reverse.</li><li>The purchase token is used only for the check and is not stored on the server.</li><li>The ranking database is restricted so that it cannot be read or written directly from the App or from outside.</li></ul>
+<h2>9. Retention and deletion</h2>
 <table><tr><th>Information</th><th>How long it is kept and how to delete it</th></tr>
 <tr><td>Information stored on your device</td><td>Until you clear the App's data or uninstall the App. Export the results you need first</td></tr>
 <tr><td>Value that counts requests</td><td>Deleted in turn once 1 hour has passed since the last request</td></tr>
 <tr><td>Testers' email addresses</td><td>Until you ask to leave the test or the test ends</td></tr>
 <tr><td>Nickname and scores</td><td>Until you delete them or the online ranks end. Stopping auto-join alone does not delete them</td></tr>
 <tr><td>Records of reports</td><td>One year from the day we receive the report. After that, records are deleted in turn.</td></tr>
+<tr><td>Communication logs of the purchase verification server</td><td>30 days. After that, they are deleted in turn</td></tr>
 <tr><td>Messages you send us</td><td>As long as needed to handle them. We delete what is no longer needed</td></tr></table>
-<p>How long Supabase and Google keep their own records depends on each company's rules.</p>
+<p>How long Supabase and Google keep the records they hold on their own depends on each company's rules.</p>
 <p>You can delete your online registration under Journal &gt; Data &amp; help. See <a href="deletion-en.html">Delete registration</a> for the steps.</p>
-<h2>9. Your requests</h2>
+<h2>10. Your requests</h2>
 <p>To ask for access to, correction of, deletion of, or a stop to the use of your information, contact us at the address below. We will confirm your identity and respond in accordance with the law. We will also answer there about matters the law requires us to tell you, such as the operator's address.</p>
-<h2>10. Children</h2>
+<h2>11. Children</h2>
 <p>If you are under 16, you can play without the online ranks. In that case your nickname, scores, identification key and similar data are not sent to the ranking server. The only exception is when you choose to delete a registration made in an earlier version: the identification key is then sent to find your own registration.</p>
 <p>If you are 16 or older but still a minor, read this page with a parent or guardian and get their consent before you join the online ranks.</p>
 <p>If we learn that the ranking server holds information about a person under 16, we will delete that registration. Parents and guardians who have concerns about a child's information, or who want it deleted, can contact us at the address below.</p>
-<h2>11. Changes to this page</h2>
+<h2>12. Changes to this page</h2>
 <p>We update this page when features or external services change and information is handled differently. We will announce important changes in advance in the App or on this page. Where the law requires consent, we will ask for it again.</p>
 </main>
 <footer>Operator: tsugutoshi toda<br>Contact: <a href="mailto:orubisu.io3@gmail.com">orubisu.io3@gmail.com</a><br><a href="privacy-en.html">Privacy Policy</a><a href="terms-en.html">Terms of Use</a><a href="support-en.html">How to Play and Support</a><a href="deletion-en.html">Delete registration</a><br><a href="privacy.html" lang="ja" hreflang="ja">日本語</a></footer></html>
